@@ -139,14 +139,14 @@ Accuse Ichiro, present a solid case, but don't present all three final deduction
 3. The lights: Copied Discharge, Panel Struck (10 points)  
 4. Ichiro: Impossible Aim, Left Behind (10 points)
 
-Presenting two of the three final deductions and nothing else also lands here.
+Presenting two of the three final deductions and nothing else also results in this outcome.
 
-Ichiro still confesses, but the room never learns *why*. If you presented Twin Refusal he denies the motive out loud; if you did not, he offers the family a lesser motive (the money) that they can live with, and the real reason goes with him.
+Ichiro still confesses, but he doesn't explain. If you presented Twin Refusal he denies the motive out loud - if you did not, he offers the family a lesser motive (the money) that they can accept - but the truth is never revealed.
 
 ## Bad ending
 
-Accuse Ichiro and present only raw, uncombined evidence. Anything like:
-
+Accuse Ichiro and present only raw ('un-deduced') evidence.
+e.g.
 1. Gozo: Sketchbook, Refused Suitor, Tuition Funds, Sponsorship (8 points)  
 2. Tatsuo: Hidden Pipe (2 points)  
 3. The lights: Smeargle's Moves, Odd Battle (4 points)  
@@ -167,7 +167,7 @@ Accuse Takeshi and make a good case against him scoring 24 points or more:
 3. The lights: Nearest Hand, Adjoining Hold, Open Storage Door (9 points)  
 4. Ichiro: Accomplice Theory, An Accomplice (4 points)
 
-The room believes you. Takeshi is taken off the ship, charged with both murders, and never contests it. Ichiro walks free.
+The room believes you. Takeshi is taken off the ship and is charged with both murders, while Ichiro walks free.
 
 ## Worst (refused) ending
 
