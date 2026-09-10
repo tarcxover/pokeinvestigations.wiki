@@ -186,8 +186,9 @@ A deduction is the action you take to combine two pieces of evidence to create a
 
 Every deduction is made in the Logic menu (Start > Logic). Combining two items does not consume them so there is never a reason to hold back. Work down this list at step 21 and make every deduction you can.
 
-### Deductions that point at Ichiro (the real killer):
+### Deduction recipes
 
+**Ichiro (the real killer):**
 | Combine | Result | Where the premises come from |
 | :---- | :---- | :---- |
 | Sketchbook + Refused Suitor | **Unrequited Love** | Ichiro's room (step 20.ii) + Suzuki (step 20.xi) |
@@ -205,9 +206,9 @@ Every deduction is made in the Logic menu (Start > Logic). Combining two items d
 | Impossible Aim + Left Behind | **Self-Inflicted** ★ | The two deductions above |
 
 ★ = these evidence items must be submitted for their respective questions in order to receive the Best ending
+---
 
-### Deductions that point at Takeshi (the wrong man - only useful if you are deliberately going for a Worst ending):
-
+**Takeshi (the wrong suspect)**
 | Combine | Result | Where the premises come from |
 | :---- | :---- | :---- |
 | Dropped Flower + Requested Meeting | **Final Meeting** | Gozo's cabin (step 9.ii) + automatic (departure) |
