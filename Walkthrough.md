@@ -206,7 +206,6 @@ Every deduction is made in the Logic menu (Start > Logic). Combining two items d
 | Impossible Aim + Left Behind | **Self-Inflicted** ★ | The two deductions above |
 
 ★ = these evidence items must be submitted for their respective questions in order to receive the Best ending
----
 
 **Takeshi (the wrong suspect)**
 | Combine | Result | Where the premises come from |
