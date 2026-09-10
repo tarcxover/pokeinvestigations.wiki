@@ -2,7 +2,7 @@
 
 Optional interactions will generally result in a piece of evidence - so while you don't need to do them to beat the game, to have a chance at getting a better score at the end (as well as viewing all content within the game), you probably should.
 
-## Act 1
+# Act 1
 1. When you start the game, you'll probably want to go to the options menu and turn on autorunning.  
 2. Catch a pokemon - your options are Magnezone (west), Stoutland (central) or Cramorant (east). Stoutland is probably the best to use.  
 3. Walk back to where you started and then slightly south to the dock. After the cutscene, walk into the dock and talk to Natsue (blue dress NPC) to continue. The rest of the NPCs add some flavour but nothing meaningful.  
@@ -30,7 +30,7 @@ Optional interactions will generally result in a piece of evidence - so while yo
     1. Press Start > Logic to open the menu. The 'free' deduction you're guaranteed to have available at this point is Requested Meeting + Dropped Flower. Select both of these, press start, and you'll create a new evidence item called Final Meeting.  
     2. Other deductions you should be able to make are Tuition Funds + Sponsorship = Withdrawn Funds; Breadcrumbs + Dark Residue (Stoutland only) = Artist at the Door.
 
-## Act 2
+# Act 2
 13. This is another free investigation phase.  
     1. Start by talking to the NPCs in the dining room - Joji will challenge you to a battle, and likely win if you don't have Stoutland. This will unlock a useful piece of evidence.  
     2. Walk towards the western end of the room. Press A on the top row, 3rd door from the right for a brief comment from Akie (entirely optional), otherwise talk to Franziska at the far-left side of the room to trigger the next cutscene. The only evidence to capture here is what happens when you win the Joji battle.  
@@ -56,8 +56,9 @@ Optional interactions will generally result in a piece of evidence - so while yo
     1. Press A on the breaker unit (the box in front of where you are standing) for Scorched Panel evidence item.  
     2. Press A on the bin for the Broken latch evidence item.  
     3. Leave the room and walk directly up to the poster on the wall for the Adjoining Hold evidence item.  
-    4. Walk to OUTSIDE of the storage room area where Takeshi was held, without going inside (so you're standing on the doormat). Press A here for the Open Storage Door evidence item.  
-## Act 3
+    4. Walk to OUTSIDE of the storage room area where Takeshi was held, without going inside (so you're standing on the doormat). Press A here for the Open Storage Door evidence item.
+
+# Act 3
 20. Walk upstairs - all NPCs are sitting in the dining room. This is the final free investigation phase:  
     1. You can talk to the NPCs in the dining room, but they won't give any evidence.  
     2. Each room is now unlocked. Start by visiting Ichiro's room (top-right room, opposite your room). Inspect the sketchbook & the bag at the top of the room for the Sketchbook (very important!) and Bread Eraser evidence respectively.  
@@ -103,11 +104,87 @@ Your score determines the ending you get:
 
 MAJOR SPOILERS FROM HERE:
 
-### Deduction reference
+# Endings
+
+## Prerequisites for the Perfect ending
+
+Four things are permanently missable (and will make the perfect ending impossible):
+
+* Answer Suzuki correctly in step 6 ("Gozo sponsored Ichiro's education"). Without Sponsorship there is no Withdrawn Funds, therefore no Twin Refusal.  
+* Win the battle against Ichiro in step 5. Losing counts as a defeat and he will not battle you again, costing you Smeargle's Moves, therefore Copied Discharge and Sketched Discharge.  
+* Win the battle against Kitaro on the deck. This gives you Odd Battle, the other half of Copied Discharge.
+* Inspect the sketchbook in Ichiro's room in step 20.ii, then talk to Suzuki to unlock the Refused Suitor topic which leads to Unrequited Love.
+
+## Perfect ending
+
+Accuse Ichiro, then submit:
+
+1. Gozo: Twin Refusal, Unrequited Love, Withdrawn Funds, Artist at the Door (28 points)  
+2. Tatsuo: Silenced Witness, Hidden Pipe (7 points)  
+3. The lights: Sketched Discharge, Copied Discharge, Panel Struck, Smeargle's Moves (25 points)  
+4. Ichiro: Self-Inflicted, Impossible Aim, Left Behind, No Defence (25 points)
+
+That is 85 of a possible 85\. The minimum that still qualifies is the three final deductions plus any two other Ichiro items, but there is no reason to hold anything back.
+
+You will get a longer confession scene from Ichiro, and Takeshi steps out of the closet and tells Natsue the whole truth about his father.
+
+## Good ending
+
+Accuse Ichiro, present a solid case, but don't present all three final deductions. The cleanest way to see it is to submit the basic deductions:
+
+1. Gozo: Unrequited Love, Withdrawn Funds, Artist at the Door (15 points)  
+2. Tatsuo: Silenced Witness (5 points)  
+3. The lights: Copied Discharge, Panel Struck (10 points)  
+4. Ichiro: Impossible Aim, Left Behind (10 points)
+
+Presenting two of the three final deductions and nothing else also lands here.
+
+Ichiro still confesses, but the room never learns *why*. If you presented Twin Refusal he denies the motive out loud; if you did not, he offers the family a lesser motive (the money) that they can live with, and the real reason goes with him.
+
+## Bad ending
+
+Accuse Ichiro and present only raw, uncombined evidence. Anything like:
+
+1. Gozo: Sketchbook, Refused Suitor, Tuition Funds, Sponsorship (8 points)  
+2. Tatsuo: Hidden Pipe (2 points)  
+3. The lights: Smeargle's Moves, Odd Battle (4 points)  
+4. Ichiro: No Defence (2 points)
+
+Because no deduction was presented, this is the Bad ending regardless of the total. The fastest way to see it is to submit nothing at all in every question.
+
+There are some variants of the scene \- Ichiro will dismantle your case himself depending on the evidence you presented. If you presented any crumb evidence (Bread Eraser or Artist at the Door) he takes the crumbs apart specifically, otherwise he gives a general "anyone could have tracked that in" rebuttal.
+
+Separately, if you hold/don't present the Sketchbook, Unrequited Love or Twin Refusal in your evidence menu \- you get a near-miss scene where you raise the sketchbook anyway and almost break him. Without any of those three, you hit a wall instead. (yes it's probably too complex)
+
+## Worst ending
+
+Accuse Takeshi and make a good case against him scoring 24 points or more:
+
+1. Gozo: Final Meeting, Takeshi's Revenge, Requested Meeting, Takeshi's History (14 points)  
+2. Tatsuo: Accomplice Theory, An Accomplice (4 points)  
+3. The lights: Nearest Hand, Adjoining Hold, Open Storage Door (9 points)  
+4. Ichiro: Accomplice Theory, An Accomplice (4 points)
+
+The room believes you. Takeshi is taken off the ship, charged with both murders, and never contests it. Ichiro walks free.
+
+## Worst (refused) ending
+
+Accuse Takeshi and fail to support it (i.e. get under 24 points). The simplest method is to submit nothing in all four questions.
+
+The case collapses. Nobody is taken away, and the ending is bleaker for it.
+
+### After the ending
+
+All five endings run the credits and then a case file summary showing evidence recovered, deductions presented, your final score, who you named, and a verdict line (Airtight case / Case proven / Case unproven / Wrong suspect / Case refused). If you saved at step 21, you can reload and try a different accusation without replaying the investigation.
+
+# Evidence System
+
+## Deductions
+A deduction is the action you take to combine two pieces of evidence to create a new piece of evidence. You might notice that much of the evidence you find from talking to NPCs, find on the ground etc. is more of a statement - it's factual, but doesn't say much on its own. A deduction is the game's way of allowing you to (literally) putting two and two together.
 
 Every deduction is made in the Logic menu (Start > Logic). Combining two items does not consume them so there is never a reason to hold back. Work down this list at step 21 and make every deduction you can.
 
-Deductions that point at Ichiro (the real killer):
+### Deductions that point at Ichiro (the real killer):
 
 | Combine | Result | Where the premises come from |
 | :---- | :---- | :---- |
@@ -125,7 +202,9 @@ Deductions that point at Ichiro (the real killer):
 | Bathroom Knife + Missing Knives | **Left Behind** | Bathroom (step 18.ii) + Joji's room (step 20.vii) |
 | Impossible Aim + Left Behind | **Self-Inflicted** ★ | The two deductions above |
 
-Deductions that point at Takeshi (the wrong man - only useful if you are deliberately going for a Worst ending):
+★ = these evidence items must be submitted for their respective questions in order to receive the Best ending
+
+### Deductions that point at Takeshi (the wrong man - only useful if you are deliberately going for a Worst ending):
 
 | Combine | Result | Where the premises come from |
 | :---- | :---- | :---- |
