@@ -77,10 +77,10 @@ Optional interactions will generally result in a piece of evidence - so while yo
 
 The accusation is comprised of four questions:
 
-1. Gozo \- who killed him and why  
-2. Tatsuo \- how he died  
-3. The lights \- what caused the blackout  
-4. Ichiro \- the attack in the bathroom
+1. Gozo - who killed him and why  
+2. Tatsuo - how he died  
+3. The lights - what caused the blackout  
+4. Ichiro - the attack in the bathroom
 
 For each question you may submit up to four pieces of evidence, but only evidence relevant to that question appears in the list.
 
@@ -102,7 +102,9 @@ Your score determines the ending you get:
 | Worst | Named Takeshi, 24+ points |
 | Worst (refused) | Named Takeshi, under 24 points |
 
+---
 MAJOR SPOILERS FROM HERE:
+---
 
 # Endings
 
@@ -124,9 +126,9 @@ Accuse Ichiro, then submit:
 3. The lights: Sketched Discharge, Copied Discharge, Panel Struck, Smeargle's Moves (25 points)  
 4. Ichiro: Self-Inflicted, Impossible Aim, Left Behind, No Defence (25 points)
 
-That is 85 of a possible 85\. The minimum that still qualifies is the three final deductions plus any two other Ichiro items, but there is no reason to hold anything back.
+The minimum that still qualifies is the three final deductions plus any two other Ichiro items, but there is no reason to hold anything back.
 
-You will get a longer confession scene from Ichiro, and Takeshi steps out of the closet and tells Natsue the whole truth about his father.
+You will get a longer confession scene from Ichiro, and Takeshi emerges to tell Natsue the whole truth about his plans.
 
 ## Good ending
 
@@ -152,9 +154,9 @@ Accuse Ichiro and present only raw, uncombined evidence. Anything like:
 
 Because no deduction was presented, this is the Bad ending regardless of the total. The fastest way to see it is to submit nothing at all in every question.
 
-There are some variants of the scene \- Ichiro will dismantle your case himself depending on the evidence you presented. If you presented any crumb evidence (Bread Eraser or Artist at the Door) he takes the crumbs apart specifically, otherwise he gives a general "anyone could have tracked that in" rebuttal.
+There are some variants of the scene - Ichiro will dismantle your case himself depending on the evidence you presented. If you presented any crumb evidence (Bread Eraser or Artist at the Door) he takes the crumbs apart specifically, otherwise he gives a general "anyone could have tracked that in" rebuttal.
 
-Separately, if you hold/don't present the Sketchbook, Unrequited Love or Twin Refusal in your evidence menu \- you get a near-miss scene where you raise the sketchbook anyway and almost break him. Without any of those three, you hit a wall instead. (yes it's probably too complex)
+Separately, if you hold/don't present the Sketchbook, Unrequited Love or Twin Refusal in your evidence menu - you get a near-miss scene where you raise the sketchbook anyway and almost break him. Without any of those three, you hit a wall instead. (yes it's probably too complex)
 
 ## Worst ending
 
@@ -171,7 +173,7 @@ The room believes you. Takeshi is taken off the ship, charged with both murders,
 
 Accuse Takeshi and fail to support it (i.e. get under 24 points). The simplest method is to submit nothing in all four questions.
 
-The case collapses. Nobody is taken away, and the ending is bleaker for it.
+The case collapses. Nobody is taken away, and the ending is bleak.
 
 ### After the ending
 
